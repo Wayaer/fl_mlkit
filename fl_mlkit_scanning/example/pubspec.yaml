@@ -25,3 +25,7 @@ dependency_overrides:
 
 flutter:
   uses-material-design: true
+  # fl_mlkit_scanning 目前只提供 podspec（未提供 Package.swift），
+  # 因此 example 工程关闭 iOS SPM 自动迁移，回退纯 CocoaPods 模式。
+  config:
+    enable-swift-package-manager: false
